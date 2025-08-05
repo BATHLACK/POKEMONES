@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pokemones 2020</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: rgb(203, 250, 242);
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .caja1 h1 {
+      text-align: center;
+      color: #333;
+      margin: 30px 0;
+    }
+
+    ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 0;
+      max-width: 1200px;
+    }
+
+    li {
+      width: 250px;
+      height: 250px;
+      border: 2px solid rgb(48, 2, 2);
+      background-color: white;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      margin: 5px 0 10px;
+      font-size: 18px;
+      text-align: center;
+    }
+
+    .contenido {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .contenido img {
+      width: 100px;
+      height: 100px;
+      margin-bottom: 10px;
+    }
+
+    .descripcion {
+      font-size: 14px;
+      color: #333;
+      padding: 0 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="caja1">
+    <h1>Pokemones Mamones</h1>
+  </div>
+
+  <ul>
+    <li class="froakie">
+      <h2>Froakie</h2>
+      <div class="contenido">
+        <img src="imagenes/froakie.gif" alt="Froakie" />
+        <p class="descripcion">Froakie es un Pokémon tipo agua, ágil y cubierto de espuma protectora.</p>
+      </div>
+    </li>
+
+    <li class="squirtle">
+      <h2>Squirtle</h2>
+      <div class="contenido">
+        <img src="imagenes/squirtle.gif" alt="Squirtle" />
+        <p class="descripcion">Squirtle es un Pokémon tipo agua con un caparazón resistente y ataque de agua.</p>
+      </div>
+    </li>
+
+    <li class="litten">
+      <h2>Litten</h2>
+      <div class="contenido">
+        <img src="imagenes/litten.gif" alt="Litten" />
+        <p class="descripcion">Litten es un Pokémon tipo fuego, parecido a un gato, serio y reservado.</p>
+      </div>
+    </li>
+
+    <li class="umbreon">
+      <h2>Umbreon</h2>
+      <div class="contenido">
+        <img src="imagenes/umbreon.gif" alt="Umbreon" />
+        <p class="descripcion">Umbreon es un Pokémon tipo siniestro, elegante y con anillos que brillan en la oscuridad.</p>
+      </div>
+    </li>
+
+    <li class="fennekin">
+      <h2>Fennekin</h2>
+      <div class="contenido">
+        <img src="imagenes/fennekin.gif" alt="Fennekin" />
+        <p class="descripcion">Fennekin es un Pokémon tipo fuego con orejas ardientes y actitud enérgica.</p>
+      </div>
+    </li>
+  </ul>
+</body>
+</html>
